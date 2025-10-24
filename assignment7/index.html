@@ -1,0 +1,92 @@
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wedding Planner Demo — jQuery Tasks</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<div class="container">
+<h1>Wedding Planner Demo</h1>
+<p>Created by Aluana Muslimova | Group: SE-2435 | Assignment 7</p>
+</div>
+</header>
+
+
+<main class="container">
+<section class="card">
+<h2>Part 1 — jQuery Selectors & Visibility</h2>
+<p id="demo-text">This paragraph will be updated using different jQuery selectors. Let's see how it works!</p>
+<div class="buttons">
+<button id="btn-text">Change Text</button>
+<button id="btn-html">Change HTML</button>
+<button id="btn-style">Add Style</button>
+</div>
+
+
+<p class="note">Note for testing CSS selector changes.</p>
+
+
+<h3>Show / Hide Example</h3>
+<p id="hide-text">This text can be hidden or shown.</p>
+<button id="hide-btn">Hide</button>
+<button id="show-btn">Show</button>
+<button id="toggle-btn">Toggle</button>
+</section>
+
+
+<section class="card">
+<h2>Part 2 — Fading, Sliding, and DOM Manipulation</h2>
+<h3>Fade Example</h3>
+<img id="fade-img" src="da91d2276a00d5e522ddccde840d72c6.jpg" alt="olive" class="img-box" />
+<button id="fade-in">Fade In</button>
+<button id="fade-out">Fade Out</button>
+<button id="fade-toggle">Fade Toggle</button>
+
+
+<h3>Slide Example</h3>
+<button id="slide-toggle">Toggle Panel</button>
+<div id="slide-panel">Hidden panel with some extra text. This could show details in a real project.</div>
+
+
+<h3>Add / Remove Example</h3>
+<ul id="item-list">
+<li>Guest 1</li>
+<li>Guest 2</li>
+</ul>
+<button id="add-item">Add Guest</button>
+<button id="remove-item">Remove Last</button>
+</section>
+
+
+<section class="card">
+<h2>Part 3 — Animations and Accordion</h2>
+<div id="box"></div>
+<button id="grow">Grow & Move</button>
+<button id="reset">Reset</button>
+
+
+<div class="accordion">
+<div class="section">
+<div class="title">Section 1 — Planning ideas</div>
+<div class="content"><p>Ideas for venue, theme, and decoration for your wedding day.</p></div>
+</div>
+<div class="section">
+<div class="title">Section 2 — Budget</div>
+<div class="content"><p>Keep track of expenses easily with a spreadsheet or web app.</p></div>
+</div>
+<div class="section">
+<div class="title">Section 3 — Guests</div>
+<div class="content"><p>Manage your guest list directly from your account.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+
+<footer>
+<p>Project for learning jQuery basics — selectors, effects, and animations.</p>
+</html>
